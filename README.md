@@ -1,8 +1,8 @@
-# 📼 qassette
+# Qassette
 
 **A cassette deck where the tape is a quantum state.**
 
-qassette records audio into amplitude-encoded qubit states, runs effects as
+Qassette records audio into amplitude-encoded qubit states, runs effects as
 quantum gates on the spectrum, stores each frame in a simulated mechanical
 quantum memory with real decoherence physics, and plays the music back from
 nothing but raw measurement shots. Every stage is honest quantum mechanics —
